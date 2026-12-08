@@ -1,7 +1,7 @@
 # Machine Learning Assignment - Diabetes Outcome Classification
 Random Forest vs XGBoost, and ChatGPT vs Claude as machine-learning assistants.
 
-**Student:** [YOUR NAME]  **Student ID:** [YOUR ID]  **GitHub:** [YOUR REPO URL]
+**Name:** Vivek Dhiman  **Student ID:** 25053315 
 
 ## Problem
 Binary classification of diabetes outcome (Negative/Positive) from 8 clinical features. The raw workbook is deliberately messy
