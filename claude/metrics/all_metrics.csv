@@ -1,0 +1,17 @@
+model,split,stage,part,accuracy,precision,recall,f1,roc_auc,pr_auc,log_loss
+Random Forest,80/20,baseline,train,1.0,1.0,1.0,1.0,1.0,1.0,0.1347
+Random Forest,80/20,baseline,test,0.7403,0.64,0.5926,0.6154,0.8017,0.68,0.5079
+Random Forest,80/20,tuned,train,0.8176,0.6932,0.8551,0.7657,0.9161,0.8582,0.4098
+Random Forest,80/20,tuned,test,0.7532,0.6176,0.7778,0.6885,0.8028,0.6828,0.5335
+Random Forest,70/30,baseline,train,1.0,1.0,1.0,1.0,1.0,1.0,0.1359
+Random Forest,70/30,baseline,test,0.7446,0.6618,0.5556,0.604,0.8188,0.7241,0.4856
+Random Forest,70/30,tuned,train,0.8287,0.713,0.8503,0.7756,0.9171,0.8588,0.4131
+Random Forest,70/30,tuned,test,0.7446,0.617,0.716,0.6629,0.8282,0.7163,0.5016
+XGBoost,80/20,baseline,train,1.0,1.0,1.0,1.0,1.0,1.0,0.0264
+XGBoost,80/20,baseline,test,0.7208,0.6038,0.5926,0.5981,0.7794,0.6535,0.839
+XGBoost,80/20,tuned,train,0.8192,0.7977,0.6449,0.7132,0.9069,0.8367,0.3804
+XGBoost,80/20,tuned,test,0.7208,0.6122,0.5556,0.5825,0.8102,0.6917,0.5024
+XGBoost,70/30,baseline,train,1.0,1.0,1.0,1.0,1.0,1.0,0.0264
+XGBoost,70/30,baseline,test,0.7186,0.6111,0.5432,0.5752,0.7805,0.6349,0.8376
+XGBoost,70/30,tuned,train,0.8343,0.7248,0.8449,0.7802,0.9153,0.839,0.3943
+XGBoost,70/30,tuned,test,0.7229,0.5895,0.6914,0.6364,0.8322,0.7193,0.4931

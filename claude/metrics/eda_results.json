@@ -1,0 +1,192 @@
+{
+  "class_counts": {
+    "Negative": 500,
+    "Positive": 268
+  },
+  "class_pct": {
+    "Negative": 65.1,
+    "Positive": 34.9
+  },
+  "imbalance_ratio": 1.866,
+  "skewness": {
+    "Pregnancies": 0.901,
+    "Glucose": 0.531,
+    "BloodPressure": 0.121,
+    "SkinThickness": 0.691,
+    "Insulin": 2.125,
+    "BMI": 0.607,
+    "DiabetesPedigree": 1.92,
+    "Age": 1.138
+  },
+  "summary": {
+    "Pregnancies": {
+      "count": 743.0,
+      "mean": 3.852,
+      "std": 3.369,
+      "min": 0.0,
+      "25%": 1.0,
+      "50%": 3.0,
+      "75%": 6.0,
+      "max": 17.0
+    },
+    "Glucose": {
+      "count": 729.0,
+      "mean": 121.519,
+      "std": 30.404,
+      "min": 44.0,
+      "25%": 99.0,
+      "50%": 117.0,
+      "75%": 140.0,
+      "max": 199.0
+    },
+    "BloodPressure": {
+      "count": 705.0,
+      "mean": 72.223,
+      "std": 12.401,
+      "min": 24.0,
+      "25%": 64.0,
+      "50%": 72.0,
+      "75%": 80.0,
+      "max": 122.0
+    },
+    "SkinThickness": {
+      "count": 541.0,
+      "mean": 29.153,
+      "std": 10.477,
+      "min": 7.0,
+      "25%": 22.0,
+      "50%": 29.0,
+      "75%": 36.0,
+      "max": 99.0
+    },
+    "Insulin": {
+      "count": 358.0,
+      "mean": 158.324,
+      "std": 120.436,
+      "min": 14.0,
+      "25%": 76.5,
+      "50%": 126.0,
+      "75%": 193.75,
+      "max": 846.0
+    },
+    "BMI": {
+      "count": 738.0,
+      "mean": 32.413,
+      "std": 6.954,
+      "min": 18.2,
+      "25%": 27.4,
+      "50%": 32.25,
+      "75%": 36.6,
+      "max": 67.1
+    },
+    "DiabetesPedigree": {
+      "count": 768.0,
+      "mean": 0.472,
+      "std": 0.331,
+      "min": 0.078,
+      "25%": 0.244,
+      "50%": 0.372,
+      "75%": 0.626,
+      "max": 2.42
+    },
+    "Age": {
+      "count": 766.0,
+      "mean": 33.197,
+      "std": 11.739,
+      "min": 21.0,
+      "25%": 24.0,
+      "50%": 29.0,
+      "75%": 40.75,
+      "max": 81.0
+    }
+  },
+  "iqr_outliers": {
+    "Pregnancies": 4,
+    "Glucose": 0,
+    "BloodPressure": 13,
+    "SkinThickness": 3,
+    "Insulin": 22,
+    "BMI": 8,
+    "DiabetesPedigree": 29,
+    "Age": 13
+  },
+  "strong_feature_pairs_abs_r_ge_0.4": [
+    [
+      "Pregnancies",
+      "Age",
+      0.534
+    ],
+    [
+      "Glucose",
+      "Insulin",
+      0.563
+    ],
+    [
+      "SkinThickness",
+      "BMI",
+      0.646
+    ]
+  ],
+  "target_correlation": {
+    "Glucose": 0.503,
+    "BMI": 0.316,
+    "Insulin": 0.307,
+    "SkinThickness": 0.259,
+    "Age": 0.24,
+    "Pregnancies": 0.213,
+    "BloodPressure": 0.177,
+    "DiabetesPedigree": 0.174
+  },
+  "vif": {
+    "Pregnancies": 1.39,
+    "Glucose": 1.29,
+    "BloodPressure": 1.22,
+    "SkinThickness": 1.43,
+    "Insulin": 1.18,
+    "BMI": 1.53,
+    "DiabetesPedigree": 1.04,
+    "Age": 1.56
+  },
+  "feature_vs_target_tests": {
+    "Pregnancies": {
+      "mean_neg": 3.33,
+      "mean_pos": 4.83,
+      "mannwhitney_p": 2.26e-07
+    },
+    "Glucose": {
+      "mean_neg": 110.33,
+      "mean_pos": 142.44,
+      "mannwhitney_p": 1.03e-39
+    },
+    "BloodPressure": {
+      "mean_neg": 70.62,
+      "mean_pos": 75.23,
+      "mannwhitney_p": 8.13e-07
+    },
+    "SkinThickness": {
+      "mean_neg": 27.24,
+      "mean_pos": 33.0,
+      "mannwhitney_p": 6.96e-10
+    },
+    "Insulin": {
+      "mean_neg": 132.43,
+      "mean_pos": 210.98,
+      "mannwhitney_p": 3.63e-12
+    },
+    "BMI": {
+      "mean_neg": 30.81,
+      "mean_pos": 35.43,
+      "mannwhitney_p": 2.23e-17
+    },
+    "DiabetesPedigree": {
+      "mean_neg": 0.43,
+      "mean_pos": 0.55,
+      "mannwhitney_p": 1.2e-06
+    },
+    "Age": {
+      "mean_neg": 31.14,
+      "mean_pos": 37.04,
+      "mannwhitney_p": 1e-17
+    }
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "raw_shape": [
+    776,
+    9
+  ],
+  "raw_columns": [
+    "Pregnancies",
+    "glucose_level (mg/dL)",
+    "Blood Pressure",
+    "SKIN_THICKNESS",
+    "Insulin (mu U/ml)",
+    "BMI",
+    "Diabetes_Pedigree_Func",
+    "Age",
+    "Outcome / Target"
+  ],
+  "raw_exact_duplicates": 8,
+  "format_audit": [
+    {
+      "column": "Pregnancies",
+      "entries_in_wrong_format": 68,
+      "recovered_by_parsing": 43,
+      "true_missing_tokens": 25,
+      "examples": [
+        "\"2\"",
+        "\"9\"",
+        "\"7\"",
+        "?",
+        "\"3\""
+      ]
+    },
+    {
+      "column": "Glucose",
+      "entries_in_wrong_format": 100,
+      "recovered_by_parsing": 66,
+      "true_missing_tokens": 34,
+      "examples": [
+        "116 mg/dL",
+        "78 mg/dL",
+        "115 mg/dL",
+        "125 mg/dL",
+        "?"
+      ]
+    },
+    {
+      "column": "BloodPressure",
+      "entries_in_wrong_format": 88,
+      "recovered_by_parsing": 67,
+      "true_missing_tokens": 21,
+      "examples": [
+        NaN,
+        "74 mmHg",
+        "70 mmHg",
+        "?",
+        "84 mmHg"
+      ]
+    },
+    {
+      "column": "SkinThickness",
+      "entries_in_wrong_format": 0,
+      "recovered_by_parsing": 0,
+      "true_missing_tokens": 0,
+      "examples": []
+    },
+    {
+      "column": "Insulin",
+      "entries_in_wrong_format": 63,
+      "recovered_by_parsing": 16,
+      "true_missing_tokens": 47,
+      "examples": [
+        NaN,
+        "zero"
+      ]
+    },
+    {
+      "column": "BMI",
+      "entries_in_wrong_format": 106,
+      "recovered_by_parsing": 85,
+      "true_missing_tokens": 21,
+      "examples": [
+        "28.1 kg/m2",
+        "43,1",
+        "35,3",
+        "missing",
+        "39.3 kg/m2"
+      ]
+    },
+    {
+      "column": "DiabetesPedigree",
+      "entries_in_wrong_format": 119,
+      "recovered_by_parsing": 119,
+      "true_missing_tokens": 0,
+      "examples": [
+        "\"0.627\"",
+        "0,351",
+        "0,232",
+        "\"0.665\"",
+        "0,467"
+      ]
+    },
+    {
+      "column": "Age",
+      "entries_in_wrong_format": 0,
+      "recovered_by_parsing": 0,
+      "true_missing_tokens": 0,
+      "examples": []
+    }
+  ],
+  "target_labels_original": {
+    "0": 361,
+    "1": 195,
+    "false": 43,
+    "Negative": 37,
+    "Neg": 34,
+    "No": 30,
+    "Yes": 25,
+    "true": 18,
+    "Pos": 17,
+    "Positive": 16
+  },
+  "target_unmapped": 0,
+  "duplicates_removed_after_cleaning": 8,
+  "rows_after_cleaning": 768,
+  "impossible_zeros_set_to_nan": {
+    "Glucose": 5,
+    "BloodPressure": 33,
+    "SkinThickness": 227,
+    "Insulin": 363,
+    "BMI": 10
+  },
+  "invalid_values_set_to_nan": {
+    "BloodPressure": {
+      "count": 9,
+      "values": [
+        -999.0
+      ]
+    },
+    "Age": {
+      "count": 2,
+      "values": [
+        -25.0,
+        500.0
+      ]
+    },
+    "Pregnancies": {
+      "count": 0,
+      "values": []
+    }
+  },
+  "missing_after_processing": {
+    "Pregnancies": 25,
+    "Glucose": 39,
+    "BloodPressure": 63,
+    "SkinThickness": 227,
+    "Insulin": 410,
+    "BMI": 30,
+    "DiabetesPedigree": 0,
+    "Age": 2
+  },
+  "missing_pct_after_processing": {
+    "Pregnancies": 3.26,
+    "Glucose": 5.08,
+    "BloodPressure": 8.2,
+    "SkinThickness": 29.56,
+    "Insulin": 53.39,
+    "BMI": 3.91,
+    "DiabetesPedigree": 0.0,
+    "Age": 0.26
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "Random Forest": {
+    "mean_auc": 0.8357,
+    "std": 0.0286
+  },
+  "XGBoost": {
+    "mean_auc": 0.8327,
+    "std": 0.0301
+  }
+}
